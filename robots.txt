@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Добавьте Sitemap после публикации сайта на домене:
+# Sitemap: https://example.ru/sitemap.xml
